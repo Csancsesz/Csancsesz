@@ -21,7 +21,7 @@
 - 🔭 Currently working on **Freelance projects**
 - 🌱 Currently learning **Comp Sci and deeper agent based AI use**
 - 📍 Based in **Romania**
-- ⚡ Fun fact: **I adore music, I m also an INFJ-T**
+- ⚡ Fun facts: **I adore music, photography, videography, games and of course creating useful apps. I m also an INFJ-T**
 
 ---
 
