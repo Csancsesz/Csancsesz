@@ -1,16 +1,88 @@
-## Hi there 👋
 
-<!--
-**Csancsesz/Csancsesz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=YOUR%20NAME&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Your%20Title%20%E2%80%A2%20Your%20Specialty&descAlignY=58&descSize=20" alt="header" width="100%"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/Csancsesz">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Engineer;Building+clean%2C+scalable+products;Open+source+enthusiast;Always+learning+something+new" alt="Typing animation" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Csancsesz&label=Profile+views&color=0e75b6&style=flat" alt="views"/>
+<a href="https://github.com/Csancsesz?tab=followers"><img src="https://img.shields.io/github/followers/Csancsesz?style=flat&logo=github&color=0e75b6" alt="followers"/></a>
+
+</div>
+
+---
+
+## 👋 About Me
+
+- 🔭 Currently working on **Freelance projects**
+- 🌱 Currently learning **Comp Sci and deeper agent based AI use**
+- 📍 Based in **Romania**
+- ⚡ Fun fact: **I adore music, I m also an INFJ-T**
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,react,nodejs,html,css,docker,git,postgres,linux,androidstudio,bootstrap,cs,c,cpp,firebase,unity,kotlin,npm,vscode&theme=dark" alt="skills"/>
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Csancsesz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Csancsesz&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Csancsesz&theme=tokyonight&hide_border=true" alt="streak"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Csancsesz/Csancsesz/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Csancsesz/Csancsesz/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Csancsesz/Csancsesz/output/github-snake.svg" />
+</picture>
+
+</div>
+
+---
+
+## 📌 Featured Projects
+
+| Project | Description | Stack |
+| :-- | :-- | :-- |
+| [**Project One**](https://github.com/Csancsesz/SchemaLord) | Android game made in Unity
+| [**Project Two**](https://github.com/Csancsesz/FuelPrice) | Quick Fuel Price calculator 
+| [**Project Three**](https://github.com/Csancsesz/CarTracker) | Car expense tracking and analysing desktop app 
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://linkedin.com/in/Csancsesz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:v.cs.contact.business@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,20,24&section=footer" alt="footer" width="100%"/>
+
+</div>
