@@ -68,9 +68,9 @@
 
 | Project | Description | Stack |
 | :-- | :-- | :-- |
-| [**Project One**](https://github.com/Csancsesz/SchemaLord) | Android game made in Unity
-| [**Project Two**](https://github.com/Csancsesz/FuelPrice) | Quick Fuel Price calculator 
-| [**Project Three**](https://github.com/Csancsesz/CarTracker) | Car expense tracking and analysing desktop app 
+| [**Schema Lord**](https://github.com/Csancsesz/SchemaLord) | Android game made in Unity
+| [**Fuel Price**](https://github.com/Csancsesz/FuelPrice) | Quick Fuel Price calculator 
+| [**Car Tracker**](https://github.com/Csancsesz/CarTracker) | Car expense tracking and analysing desktop app 
 
 ---
 
@@ -78,8 +78,8 @@
 
 <div align="center">
 
-<a href="https://linkedin.com/in/Csancsesz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:v.cs.contact.business@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="[https://linkedin.com/in/Csancsesz](https://www.linkedin.com/in/csanad-levente-vancsa-b4ba612b4/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:v.cs.contact.business@gmail.com">v.cs.contact.business@gmail.com<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
