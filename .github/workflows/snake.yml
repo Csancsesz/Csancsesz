@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ${{ github.Csancsesz }}
+          github_user_name: Csancsesz
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
