@@ -1,10 +1,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=YOUR%20NAME&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Your%20Title%20%E2%80%A2%20Your%20Specialty&descAlignY=58&descSize=20" alt="header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Csancsesz&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Your%20Title%20%E2%80%A2%20Your%20Specialty&descAlignY=58&descSize=20" alt="header" width="100%"/>
 
 <a href="https://github.com/Csancsesz">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Engineer;Building+clean%2C+scalable+products;Open+source+enthusiast;Always+learning+something+new" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Always+learning+something+new" alt="Typing animation" />
 </a>
 
 <br/>
