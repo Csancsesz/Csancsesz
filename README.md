@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Csancsesz&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Your%20Title%20%E2%80%A2%20Your%20Specialty&descAlignY=58&descSize=20" alt="header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Csancsesz&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20%E2%80%A2%20Computer+Science&descAlignY=58&descSize=20" alt="header" width="100%"/>
 
 <a href="https://github.com/Csancsesz">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Always+learning+something+new" alt="Typing animation" />
@@ -66,8 +66,8 @@
 
 ## 📌 Featured Projects
 
-| Project | Description | Stack |
-| :-- | :-- | :-- |
+| Project | Description |
+| :-- | :-- |
 | [**Schema Lord**](https://github.com/Csancsesz/SchemaLord) | Android game made in Unity
 | [**Fuel Price**](https://github.com/Csancsesz/FuelPrice) | Quick Fuel Price calculator 
 | [**Car Tracker**](https://github.com/Csancsesz/CarTracker) | Car expense tracking and analysing desktop app 
@@ -78,7 +78,7 @@
 
 <div align="center">
 
-<a href="[https://linkedin.com/in/Csancsesz](https://www.linkedin.com/in/csanad-levente-vancsa-b4ba612b4/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/csanad-levente-vancsa-b4ba612b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:v.cs.contact.business@gmail.com">v.cs.contact.business@gmail.com<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
